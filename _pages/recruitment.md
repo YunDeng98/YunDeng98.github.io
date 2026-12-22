@@ -13,7 +13,7 @@ I am recruiting **postdoctoral researchers** to join my new lab at Cornell Unive
 - **Ancestral recombination graphs (ARGs) and coalescent theory.** Develop new mathematical, statistical, and computational methods for ARG inference and downstream applications to study population structure, natural selection, and other evolutionary processes. 
 - **Large language models in evolutionary genomics.** Develop large language models that integrate population genetic theory, large-scale genomic variation, and functional genomic data to understand how variants interacted with evolutionary processes in various ways. 
 
-For the second direction, I welcome candidates with strong expertise in genomic or protein language models and an interest in evolutionary biology, prior experience in population genetics will be preferred. 
+For the second direction, I welcome candidates with strong expertise in genomic or protein language models and an interest in evolutionary biology, prior experience in population genetics is preferred but not required. 
 
 The positions are fully funded for at least two years, with competitive salaries, benefits, and travel support. Start dates are flexible from **May 1, 2027** onward.
 
