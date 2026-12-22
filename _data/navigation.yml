@@ -5,5 +5,7 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
+  - title: "Recruitment"
+    url: /recruitment/
   - title: "CV"
     url: /cv/
